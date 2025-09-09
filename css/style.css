@@ -1,0 +1,167 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: wheat;
+}
+
+header{
+    background-color:rgb(70, 34, 0);
+    color: rgb(236, 204, 145);
+    padding: 1em 0;
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+}
+
+nav a {
+    color: rgb(236, 204, 145);
+    text-decoration: none;
+    font-weight: normal;
+    transition: 0.3s;
+    padding: 0.5em 0;
+}
+
+nav a:hover{
+    color: rgb(204, 124, 49);
+    text-decoration: underline;
+}
+
+#sobre{
+    text-align: center;
+    padding: 1em;
+}
+
+.servicos{
+    padding: 1.5em 0;
+    text-align: center;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+    gap: 1.5em;
+    margin-top: 1em;
+}
+
+.card{
+   background-color:rgb(70, 34, 0);
+   padding: 1em;
+   border-radius: 0.5em;
+   transition: 0.3;
+   text-align: center;
+   color: rgb(236, 204, 145);
+}
+.card h4{
+    margin-bottom: 0.5em;
+    color: rgb(236, 204, 145);
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgb(197, 95, 0); 
+}
+
+#salgado{
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.salgado-container{
+    display: flex;
+    align-items: flex-start;
+    margin: 1.2em;
+    gap: 4em;
+    max-width: 900px;
+    margin-bottom: 30px;
+    clear: both;
+    text-align: justify;
+}
+
+.salgado-container h4{
+    padding:0.7em;
+}
+
+.salgado-container img{
+    width: 20em;
+    height: auto;
+    border-radius: 5px;
+}
+
+#doces{
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.doce-container{
+    display: flex;
+    align-items: flex-start;
+    margin: 1.2em;
+    gap: 4em;
+    max-width: 900px;
+    margin-bottom: 30px;
+    clear: both;
+    text-align: justify;
+}
+
+.doce-container h4{
+    padding:0.7em;
+}
+
+.doce-container img{
+    width: 20em;
+    height: auto;
+    border-radius: 5px;
+}
+
+#bebidas{
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.bebida-container{
+    display: flex;
+    align-items: flex-start;
+    margin: 1.2em;
+    gap: 4em;
+    max-width: 900px;
+    margin-bottom: 30px;
+    clear: both;
+    text-align: justify;
+}
+
+.bebida-container h4{
+    padding:0.7em;
+}
+
+.bebida-container img{
+    width: 25em;
+    height: auto;
+    border-radius: 5px;
+}
+
+footer{
+    background-color: rgb(70, 34, 0);
+    color: wheat;
+    text-align: center;
+    padding: 2em;
+}
